@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "GodEye",
+    "slug": "godeye",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "GodEye usa la cámara para leer placas de vehículos."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "GodEye guarda la ubicación de cada avistamiento de una placa reportada."
+        }
+      ],
+      "expo-secure-store",
+      "expo-status-bar"
+    ]
+  }
+}
